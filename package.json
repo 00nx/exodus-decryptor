@@ -1,17 +1,29 @@
 {
-  "name": "exodus decrypt",
-  "version": "4.3.0",
-  "description": "exodus seedphrase decryptor",
+  "name": "exodus-decryptor",
+  "version": "5.0.0",
+  "description": "Fast Exodus wallet seed decryptor and passphrase cracker",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "bin": {
+    "exodus-decryptor": "index.js"
   },
-  "author": "00nx",
-  "license": "ISC",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "exodus",
+    "wallet",
+    "seed",
+    "seco",
+    "bip39",
+    "scrypt",
+    "decryptor"
+  ],
+  "license": "MIT",
   "dependencies": {
-    "bitcoin-seed": "^1.0.0",
-    "seco-file": "^2.0.0",
-    "secure-container": "^2.0.0",
-    "zlib-browserify": "^0.0.3"
+    "bitcoin-seed": "^1.0.0"
   }
 }
